@@ -1,18 +1,25 @@
 # bellabukss
 
-We build open-source tools for creators and developers on the Stellar network — tipping widgets, programmable payments, and on-chain primitives that are small enough to embed and powerful enough to build businesses on.
+Small tools for creators who want to get paid on the web without the platform taking a cut.
+
+## The idea
+
+Most creator monetization tools ask you to send your audience somewhere else: a Patreon page, a Ko-fi profile, a donation link that opens a new tab. We build primitives you drop directly into your own site. Your audience stays. You own the payment relationship.
 
 ## Projects
 
-| Project | Description |
-|---|---|
-| [tipjar](https://github.com/bellabukss/tipjar) | Drop-in tipping widget for creators. Two lines of HTML, fans tip in USDC, you receive it in your Stellar wallet in seconds. |
-| [RecurX](https://github.com/bellabukss/RecurX) | Programmable recurring payments for the decentralized web, built on Soroban smart contracts. |
+**[tipjar](https://github.com/bellabukss/tipjar)**: Two lines of HTML and your fans can tip you in USDC directly to your Stellar wallet. No platform account, no monthly fee, settlement in seconds.
 
-## Stack
+**[RecurX](https://github.com/bellabukss/RecurX)**: Programmable recurring payments on Soroban smart contracts. Set the schedule once, the contract handles execution. For memberships, subscriptions, and recurring donations that belong on-chain.
 
-TypeScript, Node.js, Rust (Soroban), Stellar/Horizon, SEP-24, web components.
+## Design principles
 
-## Get involved
+**Embeddable first.** Everything should work as a drop-in. If it requires a separate platform account to function, we have failed.
 
-Issues and PRs are welcome across all repos. Start with the `good first issue` label, or open a Discussion if you want to propose something bigger before writing code.
+**No lock-in.** Payments go to a wallet you control. We never hold your funds.
+
+**Open source.** Fork it, self-host it, or contribute. The code is right there.
+
+## Contributing
+
+Issues and PRs welcome. If you want to talk through a feature before building it, open a Discussion first.
